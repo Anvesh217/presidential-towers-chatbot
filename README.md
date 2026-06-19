@@ -61,3 +61,9 @@ anyone selling bed frame
 FAISS index is included so search works immediately
 No database required
 Everything runs locally
+
+## 🖼️ Demo Preview
+
+Here’s how the chatbot looks in action:
+
+![Presidential Towers Community Search](frontend/images/ui-preview.jpg)
