@@ -4,7 +4,8 @@ async function performSearch() {
 
     resultsDiv.innerHTML = "<p>Searching...</p>";
 
-    const response = await fetch(`http://127.0.0.1:8000/search?query=${encodeURIComponent(query)}&top_k=5`);
+    // const response = await fetch(`http://127.0.0.1:8000/search?query=${encodeURIComponent(query)}&top_k=5`);
+    const response = await fetch(`http://98.95.226.232:8000/search?query=${encodeURIComponent(query)}&top_k=5`);
     const data = await response.json();
 
     resultsDiv.innerHTML = "";
